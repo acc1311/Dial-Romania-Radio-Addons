@@ -1,0 +1,40 @@
+
+name: Validate Radio Addons
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate repository structure
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check required files
+        run: |
+          test -f README.md
+          test -f radio/addons/README.md
+          test -f radio/addons/station-template.json
+
+      - name: Validate JSON files
+        run: |
+          find radio/addons -name "*.json" -print0 | \
+          while IFS= read -r -d '' file; do
+            echo "Validating $file"
+            python3 -m json.tool "$file" > /dev/null
+          done
+
+      - name: Validation successful
+        run: echo "All radio add-ons files are valid."
