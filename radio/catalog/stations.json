@@ -1,0 +1,696 @@
+{
+  "version": 1,
+  "country": "RO",
+  "stations": [
+    {
+      "id": "magic-fm",
+      "name": "Magic FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "pop"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "kiss-fm",
+      "name": "Kiss FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "pop"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-zu",
+      "name": "Radio ZU",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "pop"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "europa-fm",
+      "name": "Europa FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "news"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-romania-actualitati",
+      "name": "Radio România Actualități",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "news"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "fm-radio-manele",
+      "name": "FM Radio Manele",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "manele"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "focus-fm",
+      "name": "Focus FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "pop"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-manele",
+      "name": "Radio Manele",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "manele"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "virgin-radio",
+      "name": "Virgin Radio",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "pop"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "digi-fm",
+      "name": "Digi FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "pop"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "dance-fm",
+      "name": "Dance FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "dance"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "rock-fm",
+      "name": "Rock FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "rock"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-cafe",
+      "name": "Radio Café",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "pop"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "antena-satelor",
+      "name": "Radio Antena Satelor",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "folk"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-popular",
+      "name": "Radio Popular",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "folk"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-impuls",
+      "name": "Radio Impuls",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "pop"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "national-fm",
+      "name": "Național FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "pop"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-lipova",
+      "name": "Radio Lipova",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "regional"
+      ],
+      "city": "Lipova",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-manele-vechi",
+      "name": "Radio Manele Vechi",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "manele"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "pro-fm",
+      "name": "Pro FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "pop"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-gold-fm",
+      "name": "Radio Gold FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "pop"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "deep-house-radio",
+      "name": "Deep House Radio",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "dance"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "smart-radio",
+      "name": "Smart Radio",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "pop"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "romantic-fm",
+      "name": "Romantic FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "pop"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "disco-mix",
+      "name": "Disco Mix",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "dance"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-somes",
+      "name": "Radio Someș",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "regional"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-pro-manele",
+      "name": "Radio Pro Manele",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "manele"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "one-fm",
+      "name": "One FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "dance"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "chill-fm",
+      "name": "Chill FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "dance"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-romania-cultural",
+      "name": "Radio România Cultural",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "news"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-pro-popular",
+      "name": "Radio Pro Popular",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "folk"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-as-petrecere",
+      "name": "Radio AS Petrecere",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "folk"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "digi-24-fm",
+      "name": "Digi 24 FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "news"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-hit-fm",
+      "name": "Radio HiT FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "pop"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "sport-total-fm",
+      "name": "Sport Total FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "news"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-intens",
+      "name": "Radio Intens",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "pop"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "super-fm",
+      "name": "Super FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "pop"
+      ],
+      "city": null,
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-renasterea",
+      "name": "Radio Renașterea",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "religious"
+      ],
+      "city": "Cluj-Napoca",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "oltenia-craiova",
+      "name": "Radio România Oltenia-Craiova",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "regional"
+      ],
+      "city": "Craiova",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-guerrilla",
+      "name": "Radio Guerrilla",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "rock"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-trinitas",
+      "name": "Radio Trinitas",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "religious"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-romania-iasi",
+      "name": "Radio România Iași",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "regional"
+      ],
+      "city": "Iași",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-romania-resita",
+      "name": "Radio România Reșița",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "regional"
+      ],
+      "city": "Reșița",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-romania-bucuresti-fm",
+      "name": "Radio România București FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "regional"
+      ],
+      "city": "București",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "radio-transilvania-cluj",
+      "name": "Radio Transilvania Cluj",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "regional"
+      ],
+      "city": "Cluj-Napoca",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    },
+    {
+      "id": "banat-fm",
+      "name": "Banat FM",
+      "country": "RO",
+      "language": "ro",
+      "categories": [
+        "regional"
+      ],
+      "city": "Caraș-Severin",
+      "stream_url": null,
+      "website_url": null,
+      "enabled": true,
+      "verification": "pending",
+      "notes": "Completează stream_url și website_url numai cu adrese oficiale verificate."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "pop",
+      "name": "Pop & Hituri",
+      "description": "Muzică pop, hituri și divertisment."
+    },
+    {
+      "id": "rock",
+      "name": "Rock",
+      "description": "Rock clasic, modern și alternativ."
+    },
+    {
+      "id": "dance",
+      "name": "Dance & Electronic",
+      "description": "Dance, house, electronic și disco."
+    },
+    {
+      "id": "manele",
+      "name": "Manele & Petrecere",
+      "description": "Manele și muzică de petrecere."
+    },
+    {
+      "id": "folk",
+      "name": "Populară & Etno",
+      "description": "Muzică populară, folclor și etno."
+    },
+    {
+      "id": "news",
+      "name": "Știri & Talk",
+      "description": "Știri, informații și emisiuni de discuții."
+    },
+    {
+      "id": "religious",
+      "name": "Religioase",
+      "description": "Posturi cu programe religioase."
+    },
+    {
+      "id": "regional",
+      "name": "Regionale & Locale",
+      "description": "Posturi regionale și locale."
+    },
+    {
+      "id": "jazz",
+      "name": "Jazz & Clasică",
+      "description": "Jazz, muzică clasică și instrumentală."
+    },
+    {
+      "id": "other",
+      "name": "Altele",
+      "description": "Posturi care nu se încadrează în celelalte categorii."
+    }
+  ]
+}
