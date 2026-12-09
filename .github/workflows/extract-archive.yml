@@ -18,20 +18,27 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Extract ZIP
+      - name: Extract ZIP archive
         run: |
           set -e
+
           mkdir -p _archive_extract
+
           unzip -oq Dial-Romania-Radio-Addons.zip -d _archive_extract
 
           ROOT="_archive_extract/Dial-Romania-Radio-Addons"
 
-          test -d "$ROOT"
+          if [ ! -d "$ROOT" ]; then
+            echo "Folderul Dial-Romania-Radio-Addons nu există în arhivă!"
+            exit 1
+          fi
 
-          rsync -a "$ROOT/" ./
+          # Extrage fișierele, fără alte workflow-uri GitHub
+          rsync -a --exclude='.github/' "$ROOT/" ./
+
           rm -rf _archive_extract
 
       - name: Commit extracted files
@@ -42,9 +49,10 @@ jobs:
           git add -A
 
           if git diff --cached --quiet; then
-            echo "No changes"
+            echo "Nu există modificări."
             exit 0
           fi
 
           git commit -m "chore: extract radio add-ons archive"
+
           git push
