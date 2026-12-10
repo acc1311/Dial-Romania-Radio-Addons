@@ -1,0 +1,43 @@
+﻿#EXTM3U
+#EXTINF:-1 tvg-id="radio-zu" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-zu/listen_100_100.webp" group-title="Romania",Radio ZU
+https://ivm.antenaplay.ro/liveaudio/radiozu/playlist.m3u8
+#EXTINF:-1 tvg-id="kiss-fm" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/kiss-fm/listen_100_100.webp" group-title="Romania",Kiss FM
+https://live.kissfm.ro/kissfm.aacp
+#EXTINF:-1 tvg-id="europa-fm" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/europa-fm/listen_100_100.webp" group-title="Romania",Europa FM
+https://astreaming.edi.ro:8443/EuropaFM_aac
+#EXTINF:-1 tvg-id="digi-fm" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/digi-fm/listen_100_100.webp" group-title="Romania",Digi FM
+https://edge76.rcs-rds.ro/digifm/digifm.mp3
+#EXTINF:-1 tvg-id="pro-fm" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/profm/listen_100_100.webp" group-title="Romania",ProFM
+https://edge76.rcs-rds.ro/profm/profm.mp3
+#EXTINF:-1 tvg-id="virgin-radio" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/virgin-radio/listen_100_100.webp" group-title="Romania",Virgin Radio Romania
+https://astreaming.edi.ro:8443/VirginRadio_aac
+#EXTINF:-1 tvg-id="rock-fm" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/rock-fm/listen_100_100.webp" group-title="Romania",Rock FM
+https://live.rockfm.ro/rockfm.aacp
+#EXTINF:-1 tvg-id="magic-fm" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/magic-fm/listen_100_100.webp" group-title="Romania",Magic FM
+https://live.magicfm.ro/magicfm.aacp
+#EXTINF:-1 tvg-id="radio-romania-actualitati" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-romania-actualitati/listen_100_100.webp" group-title="Romania",Radio România Actualități
+https://stream4.srr.ro:8443/romania-actualitati
+#EXTINF:-1 tvg-id="radio-romania-cultural" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-romania-cultural/listen_100_100.webp" group-title="Romania",Radio România Cultural
+https://stream4.srr.ro:8443/romania-cultural
+#EXTINF:-1 tvg-id="radio-iasi" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-iasi/listen_100_100.webp" group-title="Romania",Radio Iași
+https://stream4.srr.ro:8443/iasi
+#EXTINF:-1 tvg-id="radio-guerrilla" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-guerrilla/listen_100_100.webp" group-title="Romania",Radio Guerrilla
+https://live.guerrillaradio.ro:8443/guerrilla.aac
+#EXTINF:-1 tvg-id="dance-fm" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/dance-fm/listen_100_100.webp" group-title="Romania",Dance FM
+https://edge76.rcs-rds.ro/profm/dancefm.mp3
+#EXTINF:-1 tvg-id="one-fm" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/one-fm/listen_100_100.webp" group-title="Romania",One FM
+https://live.onefm.ro/onefm.aacp
+#EXTINF:-1 tvg-id="radio-impuls" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-impuls/listen_100_100.webp" group-title="Romania",Radio Impuls
+https://live.radio-impuls.ro/stream
+#EXTINF:-1 tvg-id="radio-trinitas" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-trinitas/listen_100_100.webp" group-title="Romania",Radio Trinitas
+https://live.radiotrinitas.ro:8003/;
+#EXTINF:-1 tvg-id="radio-popular" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-popular/listen_100_100.webp" group-title="Romania",Radio Popular
+https://livessl.radiopopular.ro:7777/live
+#EXTINF:-1 tvg-id="radio-taraf" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-taraf/listen_100_100.webp" group-title="Romania",Radio Taraf
+https://ddos.radiotaraf.ro/7100/stream
+#EXTINF:-1 tvg-id="smart-radio" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/smart-radio/listen_100_100.webp" group-title="Romania",Smart Radio
+https://live.smartradio.ro:8443/live
+#EXTINF:-1 tvg-id="national-fm" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/national-fm/listen_100_100.webp" group-title="Romania",National FM
+https://asculta.nationalfm.ro:9102/;
+#EXTINF:-1 tvg-id="radio-manele" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-manele/listen_100_100.webp" group-title="Romania",Radio Manele
+https://a1.my-control-panel.com:8000/radio.mp3

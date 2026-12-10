@@ -1,47 +1,66 @@
-# Dial Romania Radio Add-ons
+﻿# Dial Radio Romania Addon
 
-Catalog comunitar de posturi radio din România, organizat pe categorii și pregătit
-pentru extindere cu posturi noi.
+Addon / station pack pentru [Dial](https://github.com/shteeeb/Dial) care adauga optiunea **Radio Online (Romania)** cu posturi preluate din catalogul [myradioonline.ro](https://myradioonline.ro/).
 
-## Conținut
-- `radio/catalog/stations.json` – catalogul central al posturilor.
-- `radio/catalog/categories.json` – categoriile disponibile.
-- `radio/manifest.json` – metadatele catalogului.
-- `radio/addons/station-template.json` – șablon pentru adăugarea unui post.
-- `schemas/stations.schema.json` – schemă de referință.
-- `tools/validate_catalog.py` – verifică ID-urile, categoriile și URL-urile.
-- `.github/workflows/validate.yml` – verificare automată la fiecare push/PR.
+> Proiect neoficial. Nu este afiliat cu Dial, MyRadioOnline, sau posturile de radio listate.
 
-## Starea catalogului
-Pachetul inițial include 45 de nume de posturi identificate în liste publice,
-dar URL-urile stream nu sunt completate automat. Câmpurile `stream_url` și
-`website_url` sunt `null` până la verificarea unei surse oficiale. Nu sunt
-inventate adrese de streaming.
+## Ce contine
 
-`verification: pending` înseamnă că datele tehnice ale postului trebuie verificate.
-Un post poate fi marcat `verified` numai după confirmarea stream-ului.
+- `stations/romania.json` - catalogul de posturi (nume, stream URL, logo, site, genuri, sursa).
+- `stations/romania.m3u` - playlist M3U (import rapid in playere compatibile).
+- `scripts/validate_streams.ps1` - verificare rapida a stream-urilor.
+- `dial-integration/` - cod Kotlin (drop-in) pentru integrare directa in Dial (sursa).
+- `README.md` - acest fisier.
 
-## Cum adaugi un post nou
-1. Deschide `radio/catalog/stations.json`.
-2. Adaugă un obiect nou în lista `stations`, folosind `radio/addons/station-template.json`.
-3. Folosește un ID unic, cu litere mici și cratime.
-4. Alege una sau mai multe categorii existente din `radio/catalog/categories.json`.
-5. Completează stream-ul numai cu URL-ul oficial verificat.
-6. Salvează și verifică fila **Actions** după încărcare.
+## Posturi incluse (v1)
 
-## Categorii
-Pop & Hituri, Rock, Dance & Electronic, Manele & Petrecere, Populară & Etno,
-Știri & Talk, Religioase, Regionale & Locale, Jazz & Clasică și Altele.
+Radio ZU, Kiss FM, Europa FM, Digi FM, Virgin Radio Romania, Rock FM, Magic FM, Radio Romania Actualitati, Radio Romania Cultural, Radio Iasi, Radio Guerrilla, Dance FM, One FM, Radio Impuls, Radio Trinitas, Radio Popular, Radio Taraf, Smart Radio, National FM, Radio Manele.
 
-## Compatibilitate cu Dial
-Acesta este un catalog separat. Repository-ul Dial nu documentează în prezent
-un mecanism oficial de încărcare a add-on-urilor externe. Prin urmare, acest pachet
-pregătește datele și structura; integrarea efectivă în aplicația Dial necesită
-un adaptor sau o modificare compatibilă în aplicația principală.
+Sursele paginilor sunt din `https://myradioonline.ro/<slug>`.
 
-## Surse și drepturi
-Numele posturilor sunt folosite pentru identificarea serviciilor radio. Acest proiect
-nu găzduiește și nu retransmite conținut audio și nu include logo-uri sau artwork
-preluate de la terți. Respectă condițiile fiecărui post și folosește doar stream-uri
-publicate oficial ori autorizate.
-Surse de documentare: https://myradioonline.ro/ și paginile oficiale ale posturilor.
+## Cum il folosesti ca addon (station pack)
+
+Acest repo poate fi publicat pe GitHub si folosit ca sursa de date:
+
+- Raw JSON: `https://raw.githubusercontent.com/<user>/dial-radio-romania-addon/main/stations/romania.json`
+- Raw M3U: `https://raw.githubusercontent.com/<user>/dial-radio-romania-addon/main/stations/romania.m3u`
+
+Dial (sau orice client) poate descarca JSON-ul si afisa lista de posturi.
+
+## Integrare in Dial (optiune Radio Online)
+
+Dial este un client Kotlin Multiplatform (Android/Desktop). Integrarea recomandata:
+
+1. Adauga un model `OnlineRadioStation`.
+2. Adauga un provider `RomaniaRadioProvider` care citeste `stations/romania.json` (din assets sau remote).
+3. Adauga o sectiune UI "Radio Online" (tab/sectiune in Library/Home) care listeaza posturile.
+4. La click, reda `streamUrl` prin playerul existent (ExoPlayer/Media3 pe Android, VLC/engine pe desktop) ca stream live (fara durata).
+
+Vezi `dial-integration/` pentru un schelet Kotlin.
+
+### Nota tehnica
+
+- Stream-urile sunt endpoint-uri publice ale posturilor (AAC/MP3/HLS). Unele necesita GET (nu raspund la HEAD) sau au token/query dinamic; catalogul foloseste endpoint-uri stabile unde a fost posibil.
+- Pentru HLS (`.m3u8`) playerul trebuie sa suporte HLS.
+- Metadatele "now playing" depind de stream/server (ICY metadata / HLS timed metadata) si pot fi adaugate ulterior.
+
+## Actualizare / validare
+
+```powershell
+pwsh -File .\scripts\validate_streams.ps1
+```
+
+## Publicare pe GitHub
+
+```bash
+git init
+git add .
+git commit -m "Add Dial Romania online radio station pack"
+git branch -M main
+git remote add origin https://github.com/<user>/dial-radio-romania-addon.git
+git push -u origin main
+```
+
+## Licenta
+
+MIT (pentru codul si catalogul din acest repo). Logo-urile/brandurile posturilor apartin proprietarilor lor.

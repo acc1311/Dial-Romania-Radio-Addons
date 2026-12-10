@@ -1,0 +1,281 @@
+{
+  "name": "Dial Radio Romania (MyRadioOnline)",
+  "id": "dial-radio-romania",
+  "version": "1.0.0",
+  "description": "Online radio stations from Romania (source: myradioonline.ro) for Dial.",
+  "homepage": "https://myradioonline.ro/",
+  "source_project": "https://github.com/shteeeb/Dial",
+  "stations": [
+    {
+      "id": "radio-zu",
+      "name": "Radio ZU",
+      "slug": "radio-zu",
+      "streamUrl": "https://ivm.antenaplay.ro/liveaudio/radiozu/playlist.m3u8",
+      "website": "https://radiozu.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-zu/listen_100_100.webp",
+      "genres": [
+        "Top 40",
+        "Pop"
+      ],
+      "source": "https://myradioonline.ro/radio-zu"
+    },
+    {
+      "id": "kiss-fm",
+      "name": "Kiss FM",
+      "slug": "kiss-fm",
+      "streamUrl": "https://live.kissfm.ro/kissfm.aacp",
+      "website": "https://www.kissfm.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/kiss-fm/listen_100_100.webp",
+      "genres": [
+        "Hituri",
+        "Pop"
+      ],
+      "source": "https://myradioonline.ro/kiss-fm"
+    },
+    {
+      "id": "europa-fm",
+      "name": "Europa FM",
+      "slug": "europa-fm",
+      "streamUrl": "https://astreaming.edi.ro:8443/EuropaFM_aac",
+      "website": "https://www.europafm.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/europa-fm/listen_100_100.webp",
+      "genres": [
+        "Știri",
+        "Pop"
+      ],
+      "source": "https://myradioonline.ro/europa-fm"
+    },
+    {
+      "id": "digi-fm",
+      "name": "Digi FM",
+      "slug": "digi-fm",
+      "streamUrl": "https://edge76.rcs-rds.ro/digifm/digifm.mp3",
+      "website": "https://www.digifm.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/digi-fm/listen_100_100.webp",
+      "genres": [
+        "Pop",
+        "Știri"
+      ],
+      "source": "https://myradioonline.ro/digi-fm"
+    },
+    {
+      "id": "pro-fm",
+      "name": "ProFM",
+      "slug": "pro-fm",
+      "streamUrl": "https://edge76.rcs-rds.ro/profm/profm.mp3",
+      "website": "https://www.profm.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/profm/listen_100_100.webp",
+      "genres": [
+        "Pop",
+        "Hituri"
+      ],
+      "source": "https://myradioonline.ro/profm"
+    },
+    {
+      "id": "virgin-radio",
+      "name": "Virgin Radio Romania",
+      "slug": "virgin-radio",
+      "streamUrl": "https://astreaming.edi.ro:8443/VirginRadio_aac",
+      "website": "https://virginradio.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/virgin-radio/listen_100_100.webp",
+      "genres": [
+        "Pop",
+        "Hituri"
+      ],
+      "source": "https://myradioonline.ro/virgin-radio"
+    },
+    {
+      "id": "rock-fm",
+      "name": "Rock FM",
+      "slug": "rock-fm",
+      "streamUrl": "https://live.rockfm.ro/rockfm.aacp",
+      "website": "https://www.rockfm.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/rock-fm/listen_100_100.webp",
+      "genres": [
+        "Rock",
+        "Classic Rock"
+      ],
+      "source": "https://myradioonline.ro/rock-fm"
+    },
+    {
+      "id": "magic-fm",
+      "name": "Magic FM",
+      "slug": "magic-fm",
+      "streamUrl": "https://live.magicfm.ro/magicfm.aacp",
+      "website": "https://www.magicfm.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/magic-fm/listen_100_100.webp",
+      "genres": [
+        "Soft",
+        "Adult Contemporary"
+      ],
+      "source": "https://myradioonline.ro/magic-fm"
+    },
+    {
+      "id": "radio-romania-actualitati",
+      "name": "Radio România Actualități",
+      "slug": "radio-romania-actualitati",
+      "streamUrl": "https://stream4.srr.ro:8443/romania-actualitati",
+      "website": "https://www.romania-actualitati.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-romania-actualitati/listen_100_100.webp",
+      "genres": [
+        "Știri",
+        "Talk"
+      ],
+      "source": "https://myradioonline.ro/radio-romania-actualitati"
+    },
+    {
+      "id": "radio-romania-cultural",
+      "name": "Radio România Cultural",
+      "slug": "radio-romania-cultural",
+      "streamUrl": "https://stream4.srr.ro:8443/romania-cultural",
+      "website": "https://www.radioromaniacultural.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-romania-cultural/listen_100_100.webp",
+      "genres": [
+        "Cultural",
+        "Clasică"
+      ],
+      "source": "https://myradioonline.ro/radio-romania-cultural"
+    },
+    {
+      "id": "radio-iasi",
+      "name": "Radio Iași",
+      "slug": "radio-iasi",
+      "streamUrl": "https://stream4.srr.ro:8443/iasi",
+      "website": "https://www.radioiasi.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-iasi/listen_100_100.webp",
+      "genres": [
+        "Regional",
+        "Știri"
+      ],
+      "source": "https://myradioonline.ro/radio-iasi"
+    },
+    {
+      "id": "radio-guerrilla",
+      "name": "Radio Guerrilla",
+      "slug": "radio-guerrilla",
+      "streamUrl": "https://live.guerrillaradio.ro:8443/guerrilla.aac",
+      "website": "https://www.guerrillaradio.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-guerrilla/listen_100_100.webp",
+      "genres": [
+        "Alternative",
+        "Rock"
+      ],
+      "source": "https://myradioonline.ro/radio-guerrilla"
+    },
+    {
+      "id": "dance-fm",
+      "name": "Dance FM",
+      "slug": "dance-fm",
+      "streamUrl": "https://edge76.rcs-rds.ro/profm/dancefm.mp3",
+      "website": "https://www.dancefm.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/dance-fm/listen_100_100.webp",
+      "genres": [
+        "Dance",
+        "Electronic"
+      ],
+      "source": "https://myradioonline.ro/dance-fm"
+    },
+    {
+      "id": "one-fm",
+      "name": "One FM",
+      "slug": "one-fm",
+      "streamUrl": "https://live.onefm.ro/onefm.aacp",
+      "website": "https://onefm.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/one-fm/listen_100_100.webp",
+      "genres": [
+        "Dance",
+        "House"
+      ],
+      "source": "https://myradioonline.ro/one-fm"
+    },
+    {
+      "id": "radio-impuls",
+      "name": "Radio Impuls",
+      "slug": "radio-impuls",
+      "streamUrl": "https://live.radio-impuls.ro/stream",
+      "website": "https://www.radioimpuls.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-impuls/listen_100_100.webp",
+      "genres": [
+        "Pop",
+        "Local"
+      ],
+      "source": "https://myradioonline.ro/radio-impuls"
+    },
+    {
+      "id": "radio-trinitas",
+      "name": "Radio Trinitas",
+      "slug": "radio-trinitas",
+      "streamUrl": "https://live.radiotrinitas.ro:8003/;",
+      "website": "https://www.radiotrinitas.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-trinitas/listen_100_100.webp",
+      "genres": [
+        "Religios"
+      ],
+      "source": "https://myradioonline.ro/radio-trinitas"
+    },
+    {
+      "id": "radio-popular",
+      "name": "Radio Popular",
+      "slug": "radio-popular",
+      "streamUrl": "https://livessl.radiopopular.ro:7777/live",
+      "website": "https://www.radiopopular.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-popular/listen_100_100.webp",
+      "genres": [
+        "Populară",
+        "Folclor"
+      ],
+      "source": "https://myradioonline.ro/radio-popular"
+    },
+    {
+      "id": "radio-taraf",
+      "name": "Radio Taraf",
+      "slug": "radio-taraf",
+      "streamUrl": "https://ddos.radiotaraf.ro/7100/stream",
+      "website": "https://www.radiotaraf.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-taraf/listen_100_100.webp",
+      "genres": [
+        "Manele",
+        "Etno"
+      ],
+      "source": "https://myradioonline.ro/radio-taraf"
+    },
+    {
+      "id": "smart-radio",
+      "name": "Smart Radio",
+      "slug": "smart-radio",
+      "streamUrl": "https://live.smartradio.ro:8443/live",
+      "website": "https://www.smartradio.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/smart-radio/listen_100_100.webp",
+      "genres": [
+        "Pop",
+        "Oldies"
+      ],
+      "source": "https://myradioonline.ro/smart-radio"
+    },
+    {
+      "id": "national-fm",
+      "name": "National FM",
+      "slug": "national-fm",
+      "streamUrl": "https://asculta.nationalfm.ro:9102/;",
+      "website": "https://www.nationalfm.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/national-fm/listen_100_100.webp",
+      "genres": [
+        "Pop",
+        "Romanian"
+      ],
+      "source": "https://myradioonline.ro/national-fm"
+    },
+    {
+      "id": "radio-manele",
+      "name": "Radio Manele",
+      "slug": "radio-manele",
+      "streamUrl": "https://a1.my-control-panel.com:8000/radio.mp3",
+      "website": "https://myradioonline.ro/radio-manele",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-manele/listen_100_100.webp",
+      "genres": [
+        "Manele"
+      ],
+      "source": "https://myradioonline.ro/radio-manele"
+    }
+  ]
+}
