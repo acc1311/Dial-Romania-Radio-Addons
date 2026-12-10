@@ -15,10 +15,11 @@ class RomaniaRadioProvider(
     private val http: HttpClient,
     private val json: Json = Json { ignoreUnknownKeys = true },
     private val catalogUrl: String =
-        "https://raw.githubusercontent.com/<YOUR_GITHUB_USER>/dial-radio-romania-addon/main/stations/romania.json",
+        "https://raw.githubusercontent.com/acc1311/dial-radio-romania-addon/main/stations/romania.json",
 ) {
     suspend fun fetch(): OnlineRadioCatalog {
         val text: String = http.get(catalogUrl).body()
         return json.decodeFromString(OnlineRadioCatalog.serializer(), text)
     }
 }
+

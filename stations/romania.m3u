@@ -1,4 +1,4 @@
-﻿#EXTM3U
+#EXTM3U
 #EXTINF:-1 tvg-id="radio-zu" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-zu/listen_100_100.webp" group-title="Romania",Radio ZU
 https://ivm.antenaplay.ro/liveaudio/radiozu/playlist.m3u8
 #EXTINF:-1 tvg-id="kiss-fm" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/kiss-fm/listen_100_100.webp" group-title="Romania",Kiss FM
@@ -41,3 +41,27 @@ https://live.smartradio.ro:8443/live
 https://asculta.nationalfm.ro:9102/;
 #EXTINF:-1 tvg-id="radio-manele" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-manele/listen_100_100.webp" group-title="Romania",Radio Manele
 https://a1.my-control-panel.com:8000/radio.mp3
+#EXTINF:-1 tvg-id="digi-24-fm" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/digi-24-fm/listen_100_100.webp" group-title="Romania",Digi 24 FM
+https://edge76.rcs-rds.ro/digifm/digi24fm.mp3
+#EXTINF:-1 tvg-id="bucuresti-fm" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/bucuresti-fm/listen_100_100.webp" group-title="Romania",București FM
+https://stream4.srr.ro:8443/bucuresti-fm
+#EXTINF:-1 tvg-id="radio-cluj" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-cluj/listen_100_100.webp" group-title="Romania",Radio Cluj
+https://stream4.srr.ro:8443/radio-cluj
+#EXTINF:-1 tvg-id="radio-resita" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-romania-resita/listen_100_100.webp" group-title="Romania",Radio România Reșița
+https://stream4.srr.ro:8443/radio-resita
+#EXTINF:-1 tvg-id="antena-satelor" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/antena-satelor/listen_100_100.webp" group-title="Romania",Antena Satelor
+https://stream4.srr.ro:8443/antena-satelor
+#EXTINF:-1 tvg-id="radio-romania-muzical" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-romania-muzical/listen_100_100.webp" group-title="Romania",Radio România Muzical
+https://stream4.srr.ro:8443/romania-muzical
+#EXTINF:-1 tvg-id="radio-romania-international" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-romania-international/listen_100_100.webp" group-title="Romania",Radio Romania International 1
+https://stream4.srr.ro:8443/romania-rri1
+#EXTINF:-1 tvg-id="vibe-fm" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/vibe-fm/listen_100_100.webp" group-title="Romania",Vibe FM
+https://astreaming.vibefm.ro:8443/vibe_ro64
+#EXTINF:-1 tvg-id="radio-romania-resita" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-romania-resita/listen_100_100.webp" group-title="Romania",Radio România Reșița
+https://stream4.srr.ro:8443/radio-resita
+#EXTINF:-1 tvg-id="radio-vacanta" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-vacanta/listen_100_100.webp" group-title="Romania",Radio Vacanța
+https://stream4.srr.ro:8443/radio-vacanta
+#EXTINF:-1 tvg-id="radio-romania-oltenia-craiova" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-romania-oltenia-craiova/listen_100_100.webp" group-title="Romania",Radio Oltenia Craiova
+https://stream4.srr.ro:8443/radio-oltenia
+#EXTINF:-1 tvg-id="radio-timisoara" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-timisoara/listen_100_100.webp" group-title="Romania",Radio Timișoara
+https://stream4.srr.ro:8443/timisoara-fm

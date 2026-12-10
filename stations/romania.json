@@ -276,6 +276,160 @@
         "Manele"
       ],
       "source": "https://myradioonline.ro/radio-manele"
+    },
+    {
+      "id": "digi-24-fm",
+      "name": "Digi 24 FM",
+      "slug": "digi-24-fm",
+      "streamUrl": "https://edge76.rcs-rds.ro/digifm/digi24fm.mp3",
+      "website": "https://www.digi24.ro/digifm",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/digi-24-fm/listen_100_100.webp",
+      "genres": [
+        "Știri",
+        "Talk"
+      ],
+      "source": "https://myradioonline.ro/digi-24-fm"
+    },
+    {
+      "id": "bucuresti-fm",
+      "name": "București FM",
+      "slug": "bucuresti-fm",
+      "streamUrl": "https://stream4.srr.ro:8443/bucuresti-fm",
+      "website": "https://www.bucurestifm.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/bucuresti-fm/listen_100_100.webp",
+      "genres": [
+        "Regional",
+        "Știri"
+      ],
+      "source": "https://myradioonline.ro/bucuresti-fm"
+    },
+    {
+      "id": "radio-cluj",
+      "name": "Radio Cluj",
+      "slug": "radio-cluj",
+      "streamUrl": "https://stream4.srr.ro:8443/radio-cluj",
+      "website": "https://www.radiocluj.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-cluj/listen_100_100.webp",
+      "genres": [
+        "Regional",
+        "Știri"
+      ],
+      "source": "https://myradioonline.ro/radio-cluj"
+    },
+    {
+      "id": "radio-resita",
+      "name": "Radio România Reșița",
+      "slug": "radio-romania-resita",
+      "streamUrl": "https://stream4.srr.ro:8443/radio-resita",
+      "website": "https://www.radioresita.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-romania-resita/listen_100_100.webp",
+      "genres": [
+        "Regional"
+      ],
+      "source": "https://myradioonline.ro/radio-romania-resita"
+    },
+    {
+      "id": "antena-satelor",
+      "name": "Antena Satelor",
+      "slug": "antena-satelor",
+      "streamUrl": "https://stream4.srr.ro:8443/antena-satelor",
+      "website": "https://antenasatelor.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/antena-satelor/listen_100_100.webp",
+      "genres": [
+        "Folclor",
+        "Știri"
+      ],
+      "source": "https://myradioonline.ro/antena-satelor"
+    },
+    {
+      "id": "radio-romania-muzical",
+      "name": "Radio România Muzical",
+      "slug": "radio-romania-muzical",
+      "streamUrl": "https://stream4.srr.ro:8443/romania-muzical",
+      "website": "https://www.romania-muzical.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-romania-muzical/listen_100_100.webp",
+      "genres": [
+        "Clasică",
+        "Muzică"
+      ],
+      "source": "https://myradioonline.ro/radio-romania-muzical"
+    },
+    {
+      "id": "radio-romania-international",
+      "name": "Radio Romania International 1",
+      "slug": "radio-romania-international",
+      "streamUrl": "https://stream4.srr.ro:8443/romania-rri1",
+      "website": "https://www.rri.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-romania-international/listen_100_100.webp",
+      "genres": [
+        "Internațional",
+        "Știri"
+      ],
+      "source": "https://myradioonline.ro/radio-romania-international"
+    },
+    {
+      "id": "vibe-fm",
+      "name": "Vibe FM",
+      "slug": "vibe-fm",
+      "streamUrl": "https://astreaming.vibefm.ro:8443/vibe_ro64",
+      "website": "https://vibefm.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/vibe-fm/listen_100_100.webp",
+      "genres": [
+        "Pop",
+        "Hituri"
+      ],
+      "source": "https://myradioonline.ro/vibe-fm"
+    },
+    {
+      "id": "radio-romania-resita",
+      "name": "Radio România Reșița",
+      "slug": "radio-romania-resita",
+      "streamUrl": "https://stream4.srr.ro:8443/radio-resita",
+      "website": "https://www.radioresita.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-romania-resita/listen_100_100.webp",
+      "genres": [
+        "Regional"
+      ],
+      "source": "https://myradioonline.ro/radio-romania-resita"
+    },
+    {
+      "id": "radio-vacanta",
+      "name": "Radio Vacanța",
+      "slug": "radio-vacanta",
+      "streamUrl": "https://stream4.srr.ro:8443/radio-vacanta",
+      "website": "https://www.radiovacanta.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-vacanta/listen_100_100.webp",
+      "genres": [
+        "Oldies",
+        "Pop"
+      ],
+      "source": "https://myradioonline.ro/radio-vacanta"
+    },
+    {
+      "id": "radio-romania-oltenia-craiova",
+      "name": "Radio Oltenia Craiova",
+      "slug": "radio-romania-oltenia-craiova",
+      "streamUrl": "https://stream4.srr.ro:8443/radio-oltenia",
+      "website": "https://www.radiooltenia.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-romania-oltenia-craiova/listen_100_100.webp",
+      "genres": [
+        "Regional",
+        "Știri"
+      ],
+      "source": "https://myradioonline.ro/radio-romania-oltenia-craiova"
+    },
+    {
+      "id": "radio-timisoara",
+      "name": "Radio Timișoara",
+      "slug": "radio-timisoara",
+      "streamUrl": "https://stream4.srr.ro:8443/timisoara-fm",
+      "website": "https://www.radiotimisoara.ro",
+      "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-timisoara/listen_100_100.webp",
+      "genres": [
+        "Regional",
+        "Știri"
+      ],
+      "source": "https://myradioonline.ro/radio-timisoara"
     }
   ]
 }
